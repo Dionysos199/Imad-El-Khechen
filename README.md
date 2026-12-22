@@ -1,6 +1,6 @@
 # Imad El Khechen
 
-XR designer and Unity developer in Berlin. I come from fine art and teaching, and I like technology most when it changes how people meet a place, an object or each other.
+XR designer and Unity developer in Berlin. Until January 2026 I built AR and VR apps for museums, towns and training at EXCIT3D. Before that I studied Expanded Realities in Darmstadt and art in Valenciennes.
 
 At EXCIT3D I worked on more than 20 AR and VR apps for museums, towns and training from 2024 to January 2026. I studied Expanded Realities at Hochschule Darmstadt and art at ESAD Valenciennes, and completed a data science training in 2026.
 
