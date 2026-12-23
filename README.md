@@ -35,6 +35,6 @@ The code belongs to the clients, so here are videos.
 
 ## Links
 
-[Portfolio](https://imadelkhechen.wixsite.com/portfolio) · [XR demo reel](https://www.youtube.com/watch?v=Hh7YAzPuEwo) · [LinkedIn](https://www.linkedin.com/in/imad-elkhechen-5a2951a9/)
+[Portfolio](https://imadelkhechen.wixsite.com/portfolio) · [XR demo reel](https://www.youtube.com/watch?v=Hh7YAzPuEwo) · [LinkedIn](https://www.linkedin.com/in/imad-elkhechen)
 
 Arabic and French (native), English (fluent), German (B2)
