@@ -8,10 +8,10 @@ I worked on more than 20 AR and VR apps for museums, towns and training at EXCIT
 
 **Client work at EXCIT3D, 2024 to January 2026.** The code belongs to the clients, so here are videos.
 
-- [Uslar city tour](https://www.youtube.com/watch?v=BclfvUlhAPk): historical characters appear in the real streets of the town, in AR and mixed reality
 - [Fibre optic training](https://www.youtube.com/watch?v=GXVJrtGtTFY): learning to splice cables in VR, for TBS Solingen
 - [Cooking scenario](https://www.youtube.com/watch?v=2Vkd3XRwCAs): learning demonstrator for the Fraunhofer IAO KI-Studio
 - [Diamond grinding](https://www.youtube.com/watch?v=rHo6AYTuMy0): mobile AR game for a museum
+- [Uslar city tour](https://www.youtube.com/watch?v=BclfvUlhAPk): historical characters appear in the real streets of the town, in AR and mixed reality
 
 **Team and study projects**
 
